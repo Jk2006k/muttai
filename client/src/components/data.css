@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #fff7e6, #ffe0b2);
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+  position: relative;
+  animation: fadeIn 0.8s ease;
+}
+
+.container::before,
+.container::after {
+  content: "🥚";
+  position: absolute;
+  font-size: 60px;
+  opacity: 0.15;
+  animation: floatEgg 6s infinite ease-in-out;
+}
+
+.container::before {
+  top: -30px;
+  left: -20px;
+}
+
+.container::after {
+  bottom: -30px;
+  right: -20px;
+  animation-delay: 2s;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 30px;
+  color: #ff9800;
+}
+
+@keyframes floatEgg {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+    

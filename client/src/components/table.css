@@ -1,0 +1,31 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+thead {
+  background: linear-gradient(135deg, #ff9800, #f57c00);
+  color: #fff;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: center;
+}
+
+tbody tr {
+  background: #fff;
+  transition: background 0.2s ease;
+}
+
+tbody tr:nth-child(even) {
+  background: #fff8e1;
+}
+
+tbody tr:hover {
+  background: #ffe0b2;
+}
